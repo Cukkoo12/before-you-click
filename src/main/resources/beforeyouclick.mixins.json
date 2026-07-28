@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.cukkoo.beforeyouclick.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "WorldBlockStateMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
